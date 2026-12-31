@@ -1,0 +1,66 @@
+{
+  "name": "commerce-core",
+  "version": "0.1.0",
+  "description": "Framework-independent pure utilities for return paths, product variant selection, and session view selection.",
+  "license": "MIT",
+  "author": "cat9999aaa",
+  "type": "module",
+  "private": true,
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "return-target": ["src/return-target.d.ts"],
+      "selection": ["src/selection.d.ts"],
+      "session-view": ["src/session-view.d.ts"]
+    }
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./return-target": {
+      "types": "./src/return-target.d.ts",
+      "import": "./src/return-target.js",
+      "default": "./src/return-target.js"
+    },
+    "./selection": {
+      "types": "./src/selection.d.ts",
+      "import": "./src/selection.js",
+      "default": "./src/selection.js"
+    },
+    "./session-view": {
+      "types": "./src/session-view.d.ts",
+      "import": "./src/session-view.js",
+      "default": "./src/session-view.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/index.d.ts",
+    "src/return-target.js",
+    "src/return-target.d.ts",
+    "src/selection.js",
+    "src/selection.d.ts",
+    "src/session-view.js",
+    "src/session-view.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "node -e \"throw new Error('npm registry publishing is disabled; distribute via pinned Git commit or npm pack tarball.')\""
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cat9999aaa/commerce-core.git"
+  }
+}
